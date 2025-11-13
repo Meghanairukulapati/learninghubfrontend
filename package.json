@@ -1,0 +1,16 @@
+{
+  "name": "learning-platform",
+  "version": "0.1.0",
+  "description": "Minimal prototype: courses, quizzes, progress, certificates, instructor uploads",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "body-parser": "^1.20.2",
+    "bcryptjs": "^2.4.3",
+    "formidable": "^2.0.1"
+  }
+}

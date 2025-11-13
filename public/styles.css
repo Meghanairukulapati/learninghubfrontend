@@ -1,0 +1,31 @@
+body{font-family:Inter,system-ui,Segoe UI,Arial,Helvetica,sans-serif;margin:0;padding:0;background:#f5f7fb;color:#222}
+header{background:linear-gradient(90deg,#4b6cb7,#182848);color:white;padding:12px 24px;display:flex;align-items:center;justify-content:space-between}
+header h1{font-size:20px;margin:0}
+nav{display:flex;align-items:center;gap:12px;width:100%;justify-content:space-between}
+.nav-left button,.nav-right button{background:transparent;border:1px solid rgba(255,255,255,0.15);color:#fff;padding:8px 10px;border-radius:6px;cursor:pointer}
+.nav-left button:hover,.nav-right button:hover{background:rgba(255,255,255,0.06)}
+.nav-right{display:flex;align-items:center;gap:8px}
+.muted{opacity:0.85;font-size:14px;margin-right:6px}
+main{padding:28px;max-width:1000px;margin:20px auto}
+.page{background:white;padding:18px;border-radius:10px;box-shadow:0 6px 20px rgba(18,38,63,0.06)}
+.header-left{display:flex;align-items:center;gap:12px}
+.logo{width:40px;height:40px}
+.hero{display:flex;gap:20px;align-items:center}
+.hero-text{flex:1}
+.hero-img img{width:260px}
+.hidden{display:none}
+#courseList .card{border-radius:8px;padding:16px;margin:12px 0;background:linear-gradient(180deg,#fff,#f7f9fc);display:flex;justify-content:space-between;align-items:center}
+#courseList .card{border-radius:8px;padding:16px;margin:12px 0;background:linear-gradient(180deg,#fff,#f7f9fc);display:flex;justify-content:space-between;align-items:center}
+.card-left{display:flex;gap:12px;align-items:center}
+.course-img{width:84px;height:56px;object-fit:cover;border-radius:8px;border:1px solid #eee}
+.gallery{display:flex;gap:12px;margin-top:14px}
+.gallery img{width:160px;height:100px;object-fit:cover;border-radius:8px;border:1px solid #eee}
+#courseList .card h3{margin:0}
+#quizArea .q{margin:12px 0;padding:12px;border-radius:8px;background:#f9fbff}
+#progressArea .item{border-bottom:1px solid #eee;padding:12px 0}
+label{display:block;margin:8px 0}
+input[type="text"],input[type="password"],select{padding:8px;border-radius:6px;border:1px solid #ddd;width:100%;max-width:360px}
+button{border:none}
+button.primary{background:#4b6cb7;color:#fff;padding:10px 14px;border-radius:8px;cursor:pointer}
+button.ghost{background:transparent;border:1px solid #ddd;padding:8px;border-radius:6px}
+.form-row{margin:8px 0}

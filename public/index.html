@@ -1,0 +1,96 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Learning Hub</title>
+  <link rel="icon" type="image/png" href="/images/learning-hub-favicon.png">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header>
+    <div class="header-left">
+      <img src="/images/learning-hub-logo.png" alt="Learning Hub" class="logo" />
+      <h1>Learning Hub</h1>
+    </div>
+    <nav>
+      <div class="nav-left">
+        <button id="homeBtn">Home</button>
+        <button id="coursesBtn">Courses</button>
+        <button id="dashboardBtn">Dashboard</button>
+        <button id="instructorBtn">Instructor</button>
+      </div>
+      <div class="nav-right">
+        <span id="currentUser" class="muted"></span>
+        <button id="signinBtn">Sign In</button>
+        <button id="signupBtn">Sign Up</button>
+        <button id="signoutBtn" class="hidden">Sign Out</button>
+      </div>
+    </nav>
+  </header>
+  <main id="app">
+    <section id="home" class="page">
+      <div class="hero">
+        <div class="hero-text">
+          <h2>Welcome to Learning Hub</h2>
+          <p>Browse courses, take quizzes, and track your learning progress. Join as a student or instructor.</p>
+          <div class="gallery">
+            <img src="/images/photo1.svg" alt="students"/>
+            <img src="/images/photo2.svg" alt="lecture"/>
+            <img src="/images/photo3.svg" alt="certificate"/>
+          </div>
+        </div>
+        <div class="hero-img"><img src="/images/hero-photo.jpg" alt="Study"/></div>
+      </div>
+    </section>
+
+    <section id="courses" class="page hidden">
+      <h2>Courses</h2>
+      <div id="courseList"></div>
+    </section>
+
+    <section id="courseDetail" class="page hidden">
+      <h2 id="courseTitle"></h2>
+      <p id="courseDesc"></p>
+      <button id="startQuizBtn">Start Quiz</button>
+      <div id="quizArea" class="hidden"></div>
+    </section>
+
+    <section id="dashboard" class="page hidden">
+      <h2>Dashboard</h2>
+      <label>User ID: <input id="userIdInput" value="u1" /></label>
+      <button id="loadProgressBtn">Load Progress</button>
+      <div id="progressArea"></div>
+    </section>
+
+    <section id="instructor" class="page hidden">
+      <h2>Instructor</h2>
+      <label>Course ID: <input id="instrCourseId" value="c1" /></label>
+      <label>File: <input id="instrFile" type="file" /></label>
+      <button id="uploadBtn">Upload Material</button>
+      <div id="uploadResult"></div>
+    </section>
+
+    <section id="signin" class="page hidden">
+      <h2>Sign In</h2>
+      <label>Name: <input id="signinName" /></label>
+      <label>Password: <input id="signinPassword" type="password" /></label>
+      <button id="doSignin">Sign In</button>
+      <div id="signinResult"></div>
+    </section>
+
+    <section id="signup" class="page hidden">
+      <h2>Sign Up</h2>
+      <label>Name: <input id="signupName" /></label>
+      <label>Phone: <input id="signupPhone" placeholder="+1234567890" /></label>
+      <div class="form-row"><button id="sendOtpBtn" class="ghost">Send OTP</button></div>
+      <label>Enter OTP: <input id="signupOtp" /></label>
+      <label>Password: <input id="signupPassword" type="password" /></label>
+      <label>Role: <select id="signupRole"><option value="student">Student</option><option value="instructor">Instructor</option></select></label>
+      <button id="doSignup">Register</button>
+      <div id="signupResult"></div>
+    </section>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
